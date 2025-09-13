@@ -1,0 +1,111 @@
+*{
+    padding: 0;
+    margin: 0;
+    
+}
+
+.fundo{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(img/34822304-sujo-branco-fundo-do-natural-cimento-ou-pedra-velho-textura-como-uma-retro-padronizar-muro-conceptual-parede-bandeira-grunge-material-ou-construcao-foto.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.quadrado{
+    background-image: url(img/abstrato-de-escala-de-cinza_155717-86.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+    width: 500px;
+    border-radius: 20px;
+    border: 4px solid white;
+    box-shadow: -5px 5px #00000027;
+}
+
+.cal{
+    height: 260px;
+    width: 250px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: -5px 5px #00000027;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.p-espaco{
+    width: 220px;
+    height: 60px;
+    background-color: black;
+    border: 2px solid #A0A1A3;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.p-dentro{
+    width: 195px;
+    height: 40px;
+    background-color: #AEAEB0;
+    border-radius: 10px;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    padding-right: 10px;
+}
+
+p{
+    font-family: "Exo 2", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-size: 20px;
+  
+}
+
+button{
+    width: 45px;
+    height: 30px;
+    border-radius: 5px;
+    box-shadow: -3px 3px #00000027;
+    font-size: 15px;
+}
+
+table{
+    margin-top: 5px;
+    margin-left: 3px;
+    width: 220px;
+    gap: 20px;
+}
+
+.b0{
+    width: 103px;
+}
+
+.b{
+    height:60px ;
+}
+
+button:active{
+    width: 40px;
+    height: 25px;
+    margin-left: 3px;
+}
+
+.b0:active{
+    width: 98px;
+}
+
+.b:active{
+    height:55px ;
+}
